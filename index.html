@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#6366f1" />
+  <title>Meet Our Team</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+
+<body class="light-mode">
+
+  <!-- 🌗 Toggle Switch -->
+  <div class="toggle-container">
+    <label class="switch">
+      <input type="checkbox" id="modeToggle">
+      <span class="slider"></span>
+    </label>
+  </div>
+
+  <!-- 🌟 Hero Section -->
+  <header class="hero">
+    <h1>Meet Our Creative Team</h1>
+    <p>Driven by passion, powered by skill — we design, develop, and deliver digital experiences that make an impact.</p>
+  </header>
+
+  <!-- 🔍 Filter by Role -->
+  <div class="filter-controls">
+    <label for="roleFilter">Filter by Role: </label>
+    <select id="roleFilter">
+      <option value="all">All</option>
+      <option value="developer">Developer</option>
+      <option value="designer">Designer</option>
+      <option value="manager">Manager</option>
+      <option value="qa">QA Engineer</option>
+    </select>
+  </div>
+
+  <!-- 👥 Team Section -->
+  <section class="team-section">
+    <div class="team-container">
+
+      <!-- 🧊 Flip Card 1 -->
+      <div class="flip-card" data-role="developer">
+        <div class="flip-card-inner">
+          <div class="flip-card-front">
+            <img src="images/1.jpg" alt="Haris Mahmood" />
+            <h3>Haris Mahmood</h3>
+            <p class="role">Full Stack Developer</p>
+          </div>
+          <div class="flip-card-back">
+            <p>Skills:</p>
+            <div class="skills">
+              <i class="fab fa-js"></i>
+              <i class="fab fa-react"></i>
+              <i class="fab fa-node"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 🧊 Flip Card 2 -->
+      <div class="flip-card" data-role="designer">
+        <div class="flip-card-inner">
+          <div class="flip-card-front">
+            <img src="images/2.jpg" alt="Fatima Rizwan" />
+            <h3>Fatima Rizwan</h3>
+            <p class="role">UI/UX Designer</p>
+          </div>
+          <div class="flip-card-back">
+            <p>Tools:</p>
+            <div class="skills">
+              <i class="fab fa-figma"></i>
+              <i class="fab fa-sketch"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 🧊 Flip Card 3 -->
+      <div class="flip-card" data-role="manager">
+        <div class="flip-card-inner">
+          <div class="flip-card-front">
+            <img src="images/3.jpg" alt="Michael Lee" />
+            <h3>Michael Lee</h3>
+            <p class="role">Project Manager</p>
+          </div>
+          <div class="flip-card-back">
+            <p>Tools:</p>
+            <div class="skills">
+              <i class="fas fa-tasks"></i>
+              <i class="fas fa-calendar-alt"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 🧊 Flip Card 4 -->
+      <div class="flip-card" data-role="developer">
+        <div class="flip-card-inner">
+          <div class="flip-card-front">
+            <img src="images/tanisha.jpeg" alt="Tanisha" />
+            <h3>Tanisha</h3>
+            <p class="role">Web Designer & Developer</p>
+          </div>
+          <div class="flip-card-back">
+            <p>Skills:</p>
+            <div class="skills">
+              <i class="fab fa-html5" title="HTML5"></i>
+              <i class="fab fa-css3-alt" title="CSS3"></i>
+              <i class="fab fa-js" title="JavaScript"></i>
+              <i class="fas fa-laptop-code" title="Responsive Design"></i>
+            </div>
+            <div class="socials">
+              <a href="#" class="tooltip" data-tooltip="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#" class="tooltip" data-tooltip="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 🌟 Modal Popup -->
+  <div id="profileModal" class="modal">
+    <div class="modal-content">
+      <span class="close-btn">&times;</span>
+      <h2 id="modalName">Member Name</h2>
+      <p id="modalRole">Role</p>
+      <p id="modalBio">Short profile description here.</p>
+    </div>
+  </div>
+  <script src="script.js"></script>
+
+</body>
+</html>
+<!-- 🌐 Footer Section -->
+<footer class="footer">
+  <div class="footer-content">
+    <p>&copy; Tanisha 2025 TeamVision. All rights reserved.</p>
+
+  </div>
+</footer>
